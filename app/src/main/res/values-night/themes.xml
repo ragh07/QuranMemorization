@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- تغيير الـ parent إلى DarkActionBar لضمان ظهور أيقونة المنيو باللون الأبيض 🌙 -->
+    <style name="Theme.QuranMemorizationForKids" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+
+        <!-- الألوان الأساسية للتطبيق في الوضع الداكن (الأزرق والكحلي) -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- خلفية الشاشات الكحلية الداكنة الممتازة للقراءة بالليل -->
+        <item name="android:windowBackground">#0B132B</item>
+        <item name="android:colorBackgroundFloating">#1C2541</item> <!-- خلفية زر الملف الشخصي بالليل -->
+
+        <!-- 🌟 الأسطر السحرية لإجبار المنيو والنصوص على التحول للأبيض فوراً 🌟 -->
+        <item name="android:textColorPrimary">@android:color/white</item>
+        <item name="android:textColorSecondary">#E0E0E0</item>
+        <item name="actionMenuTextColor">@android:color/white</item>
+    </style>
+</resources>

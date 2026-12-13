@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_white">
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+
+     <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="  طريقي لحفظ كتاب الله"
+    android:textColor="@color/main_green"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:layout_gravity="center"
+    android:layout_marginBottom="30dp" />
+
+     <Button
+    android:id="@+id/btn_fatiha"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:text="سورة الفاتحة"
+    android:backgroundTint="@color/button_blue"
+    android:layout_marginBottom="12dp"
+    android:onClick="onSuraClick" />
+
+    <Button
+    android:id="@+id/btn_falaq"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:text="سورة الفلق"
+    android:backgroundTint="@color/button_blue"
+    android:layout_marginBottom="12dp"
+    android:onClick="onSuraClick" />
+
+    <Button
+        android:id="@+id/btn_nas"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="سورة الناس"
+        android:backgroundTint="@color/button_blue"
+        android:layout_marginBottom="12dp"
+        android:onClick="onSuraClick" />
+
+</LinearLayout>
+</ScrollView>

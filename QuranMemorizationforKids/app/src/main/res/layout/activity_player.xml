@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_white"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tv_sura_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="سورة الفاتحة"
+        android:textColor="@color/main_green"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="50dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="40dp">
+
+        <Button
+            android:id="@+id/btn_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="تشغيل"
+            android:backgroundTint="@color/button_blue"
+            android:layout_marginRight="10dp"
+            android:onClick="playAudio" />
+
+        <Button
+            android:id="@+id/btn_pause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="إيقاف"
+            android:backgroundTint="#FF5722"
+            android:onClick="pauseAudio" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="عودة للقائمة"
+        android:backgroundTint="#9E9E9E"
+        android:onClick="goBack" />
+
+</LinearLayout>

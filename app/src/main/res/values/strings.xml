@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحفيظ القرآن للأطفال</string>
+    <string name="title_main">🌟 رحلتي مع جزء عم 🌟</string>
+    <string name="hint_search">🔍 ابحث عن سورة...</string>
+    <string name="sort_default">ترتيب القائمة</string>
+    <string name="sort_reverse">من الأسفل للأعلى (عكس المصحف)</string>
+    <string name="sort_alphabetical">حسب الترتيب الأبجدي</string>
+    <string name="sort_verses_desc">الأكثر عدداً في الآيات</string>
+    <string name="sort_verses_asc">الأقل عدداً في الآيات</string>
+    <string name="btn_start" translatable="false">ابدأ الرحلة 🚀</string>
+    <string name="btn_about" translatable="false">حول التطبيق ✨</string>
+</resources>

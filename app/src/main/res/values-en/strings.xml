@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quran Memorization for Kids</string>
+    <string name="title_main">🌟 My Juz Amma Journey 🌟</string>
+    <string name="hint_search">🔍 Search for a Surah...</string>
+    <string name="sort_default">Default Order</string>
+    <string name="sort_reverse">Bottom to Top</string>
+    <string name="sort_alphabetical">Alphabetical Order</string>
+    <string name="sort_verses_desc">Most Verses First</string>
+    <string name="sort_verses_asc">Least Verses First</string>
+</resources>

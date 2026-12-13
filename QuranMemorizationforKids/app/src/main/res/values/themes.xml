@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- الثيم الرئيسي للتطبيق -->
+    <style name="Theme.QuranMemorizationForKids" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- تأكدي أن الألوان متوافقة مع تصميمك -->
+        <item name="colorPrimary">@color/main_green</item>
+        <item name="colorPrimaryVariant">@color/main_green</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+</resources>

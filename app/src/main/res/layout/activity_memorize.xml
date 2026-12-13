@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_calm_gray"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tv_encouragement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="استعن بالله يا بطل 🌟"
+            android:textColor="@color/text_dark_navy"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:backgroundTint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tv_surah_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="سورة الفاتحة"
+            android:textColor="@color/text_dark_navy"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tv_ayah_display"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="120dp"
+                android:gravity="center"
+                android:textColor="@color/text_dark_navy"
+                android:textSize="22sp"
+                android:padding="20dp"
+                android:text="نص الآية سيظهر هنا"
+                android:lineSpacingExtra="8dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/et_to_ayah"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:hint="إلى آية"
+                android:inputType="number"
+                android:gravity="center"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:id="@+id/et_from_ayah"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:hint="من آية"
+                android:inputType="number"
+                android:gravity="center"
+                android:background="@android:drawable/edit_text"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="مرات التكرار:"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_dark_navy"
+                    android:layout_marginBottom="4dp"/>
+                <Spinner
+                    android:id="@+id/sp_repeat"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@android:drawable/btn_dropdown"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.5"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="اختر القارئ:"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_dark_navy"
+                    android:layout_marginBottom="4dp"/>
+                <Spinner
+                    android:id="@+id/sp_reciter"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@android:drawable/btn_dropdown"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_play"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="ابدأ التكرار ▶️"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp"
+            android:backgroundTint="@color/button_soft_blue"
+            android:textColor="@color/text_dark_navy"
+            android:layout_marginBottom="16dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <!-- أزرار الإعادة والإيقاف الجديدة -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReplay"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="إعادة 🔄"
+                android:textSize="18sp"
+                app:cornerRadius="12dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/button_soft_accent"
+                android:textColor="@color/text_dark_navy"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStop"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="إيقاف ⏹️"
+                android:textSize="18sp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="#FFB3B3"
+                android:textColor="@color/text_dark_navy"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_previous"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="الاية السابقة"
+                android:backgroundTint="@color/button_soft_accent"
+                android:textColor="@color/text_dark_navy"
+                app:cornerRadius="12dp"
+                android:layout_marginEnd="8dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_next"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="الاية التالية"
+                android:backgroundTint="@color/button_soft_accent"
+                android:textColor="@color/text_dark_navy"
+                app:cornerRadius="12dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

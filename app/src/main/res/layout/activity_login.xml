@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFCFC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- إيموجي ترحيبي لطيف لجذب الطفل -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👑"
+            android:textSize="50sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="مرحباً بك في تطبيق التلاوة 🌟"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark_navy"
+            android:layout_marginBottom="32dp"
+            android:gravity="center"/>
+
+        <!-- حقل البريد الإلكتروني -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="البريد الإلكتروني 📧"
+            app:boxBackgroundColor="#FFFFFF"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp"
+            android:layout_marginBottom="16dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:textSize="16sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- حقل كلمة المرور -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="كلمة المرور 🔒"
+            app:boxBackgroundColor="#FFFFFF"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp"
+            android:layout_marginBottom="24dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:passwordToggleEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:textSize="16sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- زر تسجيل الدخول -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="تسجيل الدخول 🚪"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/button_soft_blue"
+            android:textColor="@color/text_dark_navy"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="12dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <!-- 🌟 زر الدخول كضيف الجديد (تم تنسيقه بلون مميز وجذاب للطفل) 🌟 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_guest_login"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="الدخول كضيف ✨"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#E8F5E9"
+            android:textColor="@color/text_dark_navy"
+            app:strokeColor="#A5D6A7"
+            app:strokeWidth="1.5dp"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="12dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <!-- زر إنشاء حساب جديد -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_register"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="إنشاء حساب جديد ✨"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFFDE7"
+            android:textColor="@color/text_dark_navy"
+            app:strokeColor="@color/button_soft_blue"
+            app:strokeWidth="1dp"
+            app:cornerRadius="16dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+    </LinearLayout>
+</ScrollView>

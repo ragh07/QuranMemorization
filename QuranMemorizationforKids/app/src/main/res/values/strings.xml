@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Quran Memorization for Kids</string>
+    <string name="title_main">هيا نحفظ القرآن معاً</string>
+    <string name="btn_start">ابدأ رحلة الحفظ</string>
+    <string name="btn_about">عن التطبيق</string>
+    <string name="about_desc">تطبيق تعليمي تفاعلي يساعد الأطفال على حفظ قصار السور بطريقة ممتعة وسهلة.</string>
+</resources>

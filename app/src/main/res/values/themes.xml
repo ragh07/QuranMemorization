@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QuranMemorizationForKids" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+
+        <!-- تغيير الألوان الأساسية  من الأخضر إلى الأزرق  -->
+        <item name="colorPrimary">#2196F3</item> <!-- أزرق حيوي ولطيف للأزرار -->
+        <item name="colorPrimaryVariant">#1976D2</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- خلفية الشاشة الفاتحة بالنهار -->
+        <item name="android:windowBackground">#F5F7FA</item> <!-- رمادي فاتح مريح جداً -->
+        <item name="android:colorBackgroundFloating">@android:color/white</item>
+
+        <!-- نصوص النهار باللون الكحلي الغامق -->
+        <item name="android:textColorPrimary">#0B132B</item>
+        <item name="android:textColorSecondary">#555555</item>
+    </style>
+</resources>

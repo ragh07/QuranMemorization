@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main_green">#1A237E</color>
+
+    <color name="button_blue">#3F51B5</color>
+
+    <color name="bg_white">#FAFAFA</color>
+
+    <color name="gold_accent">#C5A059</color>
+
+
+
+</resources>

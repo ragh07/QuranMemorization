@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main_green">#1A2E40</color>
+
+    <color name="button_blue">#A3C6D6</color>
+
+    <color name="bg_white">#F4F7F6</color>
+
+    <color name="gold_accent">#BCD4DE</color>
+
+    <!-- ألوان إضافية مساعدة ومهمة للتصميم الموحد -->
+    <color name="bg_calm_gray">#F4F7F6</color>
+    <color name="text_dark_navy">#1A2E40</color>
+    <color name="button_soft_blue">#A3C6D6</color>
+    <color name="button_soft_accent">#BCD4DE</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>

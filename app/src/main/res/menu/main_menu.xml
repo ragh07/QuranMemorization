@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/menu_language"
+        android:title="اختيار اللغة 🌐"
+        app:showAsAction="never" />
+
+
+    <!-- خيار الوضع الليلي -->
+    <item
+        android:id="@+id/menu_dark_mode"
+        android:title="الوضع الليلي 🌙"
+        app:showAsAction="never" />
+
+    <!-- خيار حول التطبيق -->
+    <item
+        android:id="@+id/menu_about"
+        android:title="نبذة عن التطبيق"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_profile"
+        android:title="الملف الشخصي"
+
+        app:showAsAction="never" />
+
+</menu>
