@@ -1,34 +1,124 @@
-Quran Memorization for Kids
-An Android app that helps children memorize the Quran one ayah at a time. Children can listen to a recitation, follow the Arabic text, and practice a short passage at their own pace.
-A practice session
-Choose Surah Al-Ikhlas, select ayahs 1–4, and set the repeat count to 3. The app plays each ayah three times before moving to the next. Children can recite along with the recording or use the repetitions to check what they remember.
-Features
-- Browse 38 surahs — Al-Fatihah and all 37 surahs of Juz Amma (78–114).
-- Find a surah by name or sort the list alphabetically or by verse count.
-- Choose a passage by setting the first and last ayahs.
-- Select a reciter for memorization practice — Alafasy, Abdul Basit, or Al-Husary.
-- Repeat each ayah 1, 2, 3, 5, or 10 times.
-- Save progress locally so the app can keep track of the last ayah practiced in each surah.
-Run the app
-1. Clone this repository or download and extract the ZIP file.
-2. In Android Studio, select File → Open and choose the project folder containing settings.gradle.kts and app/.
-3. Install Android SDK Platform 36 if prompted and wait for Gradle sync to finish.
-4. Select an emulator or a physical device running Android 9 (API 28) or later.
-5. Choose the app configuration and click Run ▶.
-Internet access is required to fetch Quran text and stream recitations from the Al Quran Cloud API. The child profile and practice progress are stored locally in SQLite.
-Implementation
-Component	Technology
-Android app	Java 11, AndroidX
-Interface	XML layouts, Material Components
-Network requests	Volley
-Local storage	SQLite
-Build	Gradle with Kotlin DSL
+# 🌙 Quran Memorization for Kids
 
+An Android application designed to help children memorize the Holy Quran through interactive learning, audio recitation, and personalized repetition.
 
-Code guide
-The main Java files are in [the application package](app/src/main/java/com/example/quranmemorizationforkids/).
-File	Responsibility
-SelectionActivity.java	Lists, filters, and sorts surahs
-PlayerActivity.java	Loads ayah text and plays recitations
-MemorizeActivity.java	Controls verse ranges, reciter selection, and repetition
-DatabaseHelper.java	Manages the local database and saves progress
+The application provides a simple and child-friendly interface that encourages children to memorize the Quran at their own pace.
+
+## 🎯 Project Objectives
+
+- Make Quran memorization easier and more enjoyable for children.
+- Improve memorization through listening and repetition.
+- Encourage independent learning.
+- Track memorization progress.
+- Provide a simple and accessible learning experience.
+
+## ✨ Features
+
+- 📖 Surah Al-Fatihah and all 37 Surahs of Juz Amma.
+- 🎧 Audio recitation by multiple Quran reciters.
+- 🔁 Customizable verse repetition (1, 2, 3, 5, or 10 times).
+- 🎯 Custom verse range selection.
+- 🔍 Search and sort Surahs.
+- 📊 Local memorization progress tracking.
+- 👤 Personalized child profile.
+- 🌐 Arabic and partial English language support.
+- 💾 Local data storage using SQLite.
+- 🎨 Child-friendly user interface.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Java | Application Development |
+| XML | User Interface Design |
+| Android Studio | Development Environment |
+| SQLite | Local Database |
+| Volley | API Integration |
+| Glide | Image Loading |
+| Material Design | UI Components |
+| Gradle | Build Management |
+| Al Quran Cloud API | Quran Text and Audio |
+
+## 🎙️ Supported Reciters
+
+- Mishary Rashid Alafasy
+- Abdul Basit Abdul Samad
+- Mahmoud Khalil Al-Husary
+
+## 📱 How It Works
+
+1. Create a child profile.
+2. Select a Surah.
+3. Choose the verses to memorize.
+4. Select a Quran reciter.
+5. Set the number of repetitions.
+6. Listen, repeat, and memorize.
+7. Save memorization progress.
+
+## 📂 Project Structure
+
+| File | Description |
+|------|-------------|
+| MainActivity.java | Main application screen |
+| LoginActivity.java | User login interface |
+| ProfileActivity.java | Child profile management |
+| SelectionActivity.java | Surah selection and search |
+| MemorizeActivity.java | Memorization and repetition management |
+| PlayerActivity.java | Audio playback |
+| DatabaseHelper.java | SQLite database management |
+| Surah.java | Surah data model |
+| SurahAdapter.java | Surah list management |
+| LocaleHelper.java | Language management |
+| AboutActivity.java | Application information |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Android Studio
+- Android SDK 36
+- Android 9.0 (API 28) or higher
+- Internet connection for Quran text and audio
+
+### Installation
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/ragh07/Quran-Memorization-for-Kid.git
+```
+
+2. Open the project in Android Studio.
+3. Sync the Gradle files.
+4. Connect an Android device or start an emulator.
+5. Run the application.
+
+## 🌐 API Integration
+
+The application uses the Al Quran Cloud API to retrieve Quranic verses and audio recitations.
+
+- [Al Quran Cloud API](https://alquran.cloud/api)
+
+## 🔮 Future Improvements
+
+- Full offline memorization support.
+- AI-powered pronunciation assessment.
+- Achievement badges and rewards.
+- Daily memorization reminders.
+- Parental progress dashboard.
+- Support for all 114 Surahs.
+- Cloud synchronization.
+
+## 👩‍💻 Author
+
+**Raghad Alghamdi**
+
+Software Engineering Student
+
+- GitHub: [@ragh07](https://github.com/ragh07)
+
+---
+
+⭐ If you find this project useful, feel free to give it a star!
+
+**Made with love to help children memorize the Holy Quran. 🤍**
